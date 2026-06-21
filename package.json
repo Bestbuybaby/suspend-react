@@ -34,7 +34,7 @@
     "test": "echo no tests yet"
   },
   "devDependencies": {
-    "@babel/core": "7.16.0",
+    "@babel/core": "7.29.6",
     "@babel/plugin-proposal-class-properties": "^7.16.0",
     "@babel/plugin-transform-modules-commonjs": "7.16.0",
     "@babel/plugin-transform-parameters": "7.16.0",
